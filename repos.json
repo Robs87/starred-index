@@ -18,7 +18,7 @@
     "category": "finance"
   },
   "helloianneo/ian-xiaohei-illustrations": {
-    "stars": 13519,
+    "stars": 13525,
     "lang": "-",
     "license": "MIT",
     "desc": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
@@ -35,7 +35,7 @@
     "category": "design"
   },
   "paywallpro/paywall-gallery": {
-    "stars": 963,
+    "stars": 966,
     "lang": "-",
     "license": "NOASSERTION",
     "desc": "Top iOS app subscription paywall and onboarding gallery with screenshots, videos, pricing models, patterns, and monetization signals.",
@@ -73,7 +73,7 @@
     "category": "obsidian"
   },
   "excalidraw/excalidraw": {
-    "stars": 137234,
+    "stars": 137290,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "Virtual whiteboard for sketching hand-drawn like diagrams",
@@ -90,7 +90,7 @@
     "category": "design"
   },
   "TNT-Likely/BeeCount-Cloud": {
-    "stars": 231,
+    "stars": 232,
     "lang": "Python",
     "license": "NOASSERTION",
     "desc": "Self-hosted cloud for BeeCount — one Docker image runs the sync server + web app · multi-device realtime sync · shared ledgers | 蜜蜂记账自建云:一个 Docker 镜像跑齐同步服务与 Web 端 · 多端实时同步 · 共享账本",
@@ -118,7 +118,7 @@
     "category": "finance"
   },
   "TNT-Likely/BeeCount": {
-    "stars": 3035,
+    "stars": 3040,
     "lang": "Dart",
     "license": "NOASSERTION",
     "desc": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
@@ -145,7 +145,7 @@
     "category": "finance"
   },
   "op7418/guizang-ppt-skill": {
-    "stars": 31196,
+    "stars": 31231,
     "lang": "HTML",
     "license": "AGPL-3.0",
     "desc": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
@@ -166,7 +166,7 @@
     "category": "design"
   },
   "lewislulu/html-ppt-skill": {
-    "stars": 9406,
+    "stars": 9414,
     "lang": "HTML",
     "license": "MIT",
     "desc": "HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations",
@@ -175,7 +175,7 @@
     "category": "design"
   },
   "nexu-io/open-design": {
-    "stars": 111891,
+    "stars": 112004,
     "lang": "TypeScript",
     "license": "Apache-2.0",
     "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
@@ -205,7 +205,7 @@
     "category": "design"
   },
   "Imbad0202/academic-research-skills": {
-    "stars": 60407,
+    "stars": 60506,
     "lang": "Python",
     "license": "NOASSERTION",
     "desc": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
@@ -223,7 +223,7 @@
     "category": "agent-skills"
   },
   "wg-easy/wg-easy": {
-    "stars": 27734,
+    "stars": 27735,
     "lang": "TypeScript",
     "license": "AGPL-3.0",
     "desc": "The easiest way to run WireGuard VPN + Web-based Admin UI.",
@@ -253,7 +253,7 @@
     "category": "api-proxy"
   },
   "ka-pi-ba-la/AIbijia": {
-    "stars": 1733,
+    "stars": 1734,
     "lang": "-",
     "license": "MIT",
     "desc": "分享便宜靠谱Token，抹平信息差",
@@ -262,7 +262,7 @@
     "category": "api-proxy"
   },
   "router-for-me/Cli-Proxy-API-Management-Center": {
-    "stars": 4875,
+    "stars": 4874,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status monitoring.",
@@ -271,7 +271,7 @@
     "category": "api-proxy"
   },
   "router-for-me/CLIProxyAPI": {
-    "stars": 60453,
+    "stars": 60513,
     "lang": "Go",
     "license": "MIT",
     "desc": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
@@ -289,7 +289,7 @@
     "category": "ai-agent"
   },
   "looplj/axonhub": {
-    "stars": 5543,
+    "stars": 5544,
     "lang": "Go",
     "license": "Apache-2.0",
     "desc": "⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.",
@@ -314,7 +314,7 @@
     "category": "api-proxy"
   },
   "Wei-Shaw/sub2api": {
-    "stars": 47263,
+    "stars": 47303,
     "lang": "Go",
     "license": "LGPL-3.0",
     "desc": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
@@ -333,7 +333,7 @@
     "category": "api-proxy"
   },
   "jnMetaCode/agency-agents-zh": {
-    "stars": 22639,
+    "stars": 22659,
     "lang": "Shell",
     "license": "MIT",
     "desc": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
@@ -362,7 +362,7 @@
     "category": "agent-skills"
   },
   "multica-ai/andrej-karpathy-skills": {
-    "stars": 239981,
+    "stars": 240217,
     "lang": "-",
     "license": "-",
     "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
@@ -371,7 +371,7 @@
     "category": "agent-skills"
   },
   "SamurAIGPT/llm-wiki-agent": {
-    "stars": 3788,
+    "stars": 3792,
     "lang": "Python",
     "license": "MIT",
     "desc": "A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and maintains a persistent interlinked wiki. Works with Claude Code, Codex, OpenCode, Gemini CLI. No API key needed.",
@@ -428,7 +428,7 @@
     "category": "finance"
   },
   "tw93/Mole": {
-    "stars": 77820,
+    "stars": 77889,
     "lang": "Shell",
     "license": "GPL-3.0",
     "desc": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
@@ -458,7 +458,7 @@
     "category": "selfhost"
   },
   "alchaincyf/darwin-skill": {
-    "stars": 7265,
+    "stars": 7271,
     "lang": "HTML",
     "license": "MIT",
     "desc": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.",
@@ -482,7 +482,7 @@
     "category": "agent-skills"
   },
   "MemPalace/mempalace": {
-    "stars": 60905,
+    "stars": 60918,
     "lang": "Python",
     "license": "MIT",
     "desc": "The best-benchmarked open-source AI memory system. And it's free.",
@@ -498,7 +498,7 @@
     "category": "ai-agent"
   },
   "NarratorAI-Studio/narrator-ai-cli-skill": {
-    "stars": 3479,
+    "stars": 3481,
     "lang": "-",
     "license": "MIT",
     "desc": "AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用",
@@ -523,7 +523,7 @@
     "category": "agent-skills"
   },
   "alchaincyf/nuwa-skill": {
-    "stars": 40203,
+    "stars": 40268,
     "lang": "Python",
     "license": "MIT",
     "desc": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
@@ -553,7 +553,7 @@
     "category": "agent-skills"
   },
   "labarba/sciwrite": {
-    "stars": 1221,
+    "stars": 1223,
     "lang": "Python",
     "license": "NOASSERTION",
     "desc": "Agent Skill for AI-assisted manuscript writing review, based on Dr. Kristin Sainani's \"Writing in the Sciences\" methodology.",
@@ -562,7 +562,7 @@
     "category": "agent-skills"
   },
   "garrytan/gbrain": {
-    "stars": 34186,
+    "stars": 34234,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
@@ -571,7 +571,7 @@
     "category": "ai-agent"
   },
   "KKKKhazix/khazix-skills": {
-    "stars": 23284,
+    "stars": 23569,
     "lang": "Python",
     "license": "MIT",
     "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
@@ -590,7 +590,7 @@
     "category": "agent-skills"
   },
   "alchaincyf/hermes-agent-orange-book": {
-    "stars": 5113,
+    "stars": 5112,
     "lang": "Python",
     "license": "NOASSERTION",
     "desc": "Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南",
@@ -610,7 +610,7 @@
     "category": "agent-skills"
   },
   "microsoft/markitdown": {
-    "stars": 200861,
+    "stars": 201067,
     "lang": "Python",
     "license": "MIT",
     "desc": "Python tool for converting files and office documents to Markdown.",
@@ -649,7 +649,7 @@
     "category": "design"
   },
   "haierkeys/obsidian-fast-note-sync": {
-    "stars": 3240,
+    "stars": 3242,
     "lang": "JavaScript",
     "license": "Apache-2.0",
     "desc": "Can be privately deployed, focusing on providing Obsidian users with a seamless, distraction-free note synchronization plugin with real-time sync across multiple platforms, supporting Mac, Windows, Android, iOS, and offering multilingual support.可私有化部署，专注为 Obsidian 用户提供无打扰、丝般顺滑、多端实时同步的多平台笔记同步插件。",
@@ -662,7 +662,7 @@
     "category": "obsidian"
   },
   "haierkeys/fast-note-sync-service": {
-    "stars": 2646,
+    "stars": 2651,
     "lang": "Go",
     "license": "Apache-2.0",
     "desc": "High-performance, low-latency note synchronization, online management, and remote REST API service platform.",
@@ -680,7 +680,7 @@
     "category": "obsidian"
   },
   "luongnv89/claude-howto": {
-    "stars": 47980,
+    "stars": 47990,
     "lang": "Python",
     "license": "MIT",
     "desc": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
@@ -693,7 +693,7 @@
     "category": "agent-skills"
   },
   "affaan-m/ECC": {
-    "stars": 321022,
+    "stars": 321481,
     "lang": "JavaScript",
     "license": "MIT",
     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
@@ -720,7 +720,7 @@
     "category": "agent-skills"
   },
   "NousResearch/hermes-agent": {
-    "stars": 270439,
+    "stars": 270782,
     "lang": "Python",
     "license": "NOASSERTION",
     "desc": "The agent that grows with you",
@@ -743,7 +743,7 @@
     "category": "ai-agent"
   },
   "larksuite/cli": {
-    "stars": 18377,
+    "stars": 18381,
     "lang": "Go",
     "license": "MIT",
     "desc": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
@@ -752,7 +752,7 @@
     "category": "agent-skills"
   },
   "farion1231/cc-switch": {
-    "stars": 160443,
+    "stars": 160621,
     "lang": "Rust",
     "license": "MIT",
     "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
@@ -781,7 +781,7 @@
     "category": "ai-agent"
   },
   "nexu-io/nexu": {
-    "stars": 3299,
+    "stars": 3297,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "The simplest desktop client for OpenClaw 🦞 — bridge your Agent to WeChat, Feishu, Slack & Discord in one click. Works with Claude Code, Codex & any LLM. BYOK, Oauth, local-first, chat from your phone 24/7.",
@@ -810,7 +810,7 @@
     "category": "ai-agent"
   },
   "lightpanda-io/browser": {
-    "stars": 43109,
+    "stars": 43136,
     "lang": "Zig",
     "license": "AGPL-3.0",
     "desc": "Lightpanda: the headless browser designed for AI and automation",
@@ -828,7 +828,7 @@
     "category": "design"
   },
   "geekjourneyx/md2wechat-skill": {
-    "stars": 3846,
+    "stars": 3845,
     "lang": "Go",
     "license": "NOASSERTION",
     "desc": "面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。",
@@ -858,7 +858,7 @@
     "category": "design"
   },
   "zarazhangrui/follow-builders": {
-    "stars": 7266,
+    "stars": 7267,
     "lang": "JavaScript",
     "license": "-",
     "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
@@ -867,7 +867,7 @@
     "category": "rss"
   },
   "volcengine/OpenViking": {
-    "stars": 43526,
+    "stars": 43568,
     "lang": "Python",
     "license": "AGPL-3.0",
     "desc": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
@@ -888,7 +888,7 @@
     "category": "ai-agent"
   },
   "mem9-ai/mem9": {
-    "stars": 1236,
+    "stars": 1237,
     "lang": "TypeScript",
     "license": "Apache-2.0",
     "desc": "Unlimited memory for OpenClaw",
@@ -899,7 +899,7 @@
     "category": "ai-agent"
   },
   "obra/superpowers": {
-    "stars": 336131,
+    "stars": 336562,
     "lang": "Shell",
     "license": "MIT",
     "desc": "An agentic skills framework & software development methodology that works.",
@@ -917,7 +917,7 @@
     "category": "agent-skills"
   },
   "kevinho/clawfeed": {
-    "stars": 2436,
+    "stars": 2437,
     "lang": "HTML",
     "license": "MIT",
     "desc": "ClawFeed — AI-powered news digest with structured summaries from Twitter/RSS feeds and web dashboard",
@@ -942,7 +942,7 @@
     "category": "ai-agent"
   },
   "garrytan/gstack": {
-    "stars": 143473,
+    "stars": 143680,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
@@ -957,7 +957,7 @@
     "category": "ai-agent"
   },
   "MemTensor/MemOS": {
-    "stars": 12620,
+    "stars": 12624,
     "lang": "TypeScript",
     "license": "Apache-2.0",
     "desc": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
@@ -999,7 +999,7 @@
     "category": "agent-skills"
   },
   "Johnshall/Shadowrocket-ADBlock-Rules-Forever": {
-    "stars": 32823,
+    "stars": 32854,
     "lang": "-",
     "license": "NOASSERTION",
     "desc": "提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。",
@@ -1053,7 +1053,7 @@
     "category": "agent-skills"
   },
   "AlexAnys/awesome-openclaw-usecases-zh": {
-    "stars": 4462,
+    "stars": 4461,
     "lang": "-",
     "license": "MIT",
     "desc": "🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 新手友好 ",
@@ -1083,7 +1083,7 @@
     "category": "agent-skills"
   },
   "slowmist/openclaw-security-practice-guide": {
-    "stars": 2828,
+    "stars": 2826,
     "lang": "Shell",
     "license": "MIT",
     "desc": "This guide is designed for OpenClaw itself (Agent-facing), not as a traditional human-only hardening checklist.",
@@ -1110,7 +1110,7 @@
     "category": "api-proxy"
   },
   "hesamsheikh/awesome-openclaw-usecases": {
-    "stars": 31642,
+    "stars": 31637,
     "lang": "-",
     "license": "MIT",
     "desc": "A community collection of OpenClaw use cases for making life easier.",
@@ -1128,7 +1128,7 @@
     "category": "agent-skills"
   },
   "firecrawl/firecrawl": {
-    "stars": 219168,
+    "stars": 219565,
     "lang": "TypeScript",
     "license": "AGPL-3.0",
     "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -1157,7 +1157,7 @@
     "category": "rss"
   },
   "heyitsnoah/claudesidian": {
-    "stars": 2621,
+    "stars": 2620,
     "lang": "Python",
     "license": "MIT",
     "desc": "-",
@@ -1166,7 +1166,7 @@
     "category": "obsidian"
   },
   "fish2018/pansou": {
-    "stars": 15557,
+    "stars": 15560,
     "lang": "Go",
     "license": "MIT",
     "desc": "PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。仅供学习研究，请勿以各种形式用于盈利目的。 https://t.me/s/webhtv",
@@ -1175,7 +1175,7 @@
     "category": "selfhost"
   },
   "Cirn09/calibre-do-not-translate-my-path": {
-    "stars": 1896,
+    "stars": 1897,
     "lang": "Python",
     "license": "GPL-3.0",
     "desc": "Switch my calibre library from ascii path to plain Unicode path. 将我的书库从拼音目录切换至非纯英文（中文）命名",
@@ -1202,7 +1202,7 @@
     "category": "selfhost"
   },
   "RSSNext/Folo": {
-    "stars": 39484,
+    "stars": 39479,
     "lang": "TypeScript",
     "license": "AGPL-3.0",
     "desc": "🧡 Folo is the AI RSS Reader",
@@ -1217,7 +1217,7 @@
     "category": "rss"
   },
   "immich-app/immich": {
-    "stars": 121266,
+    "stars": 121236,
     "lang": "TypeScript",
     "license": "AGPL-3.0",
     "desc": "High performance self-hosted photo and video management solution.",
@@ -1243,7 +1243,7 @@
     "category": "selfhost"
   },
   "cmliu/CF-Workers-docker.io": {
-    "stars": 9156,
+    "stars": 9152,
     "lang": "JavaScript",
     "license": "-",
     "desc": "这个项目是一个基于 Cloudflare Workers 的 Docker 镜像代理工具。它能够中转对 Docker 官方镜像仓库的请求，解决一些访问限制和加速访问的问题。",
@@ -1293,7 +1293,7 @@
     "category": "notion"
   },
   "malinkang/weread2notion-pro": {
-    "stars": 3413,
+    "stars": 3414,
     "lang": "Python",
     "license": "-",
     "desc": "-",
@@ -1302,7 +1302,7 @@
     "category": "notion"
   },
   "jxxghp/MoviePilot": {
-    "stars": 12275,
+    "stars": 12281,
     "lang": "Python",
     "license": "GPL-3.0",
     "desc": "NAS媒体库自动化管理工具",
@@ -1311,7 +1311,7 @@
     "category": "selfhost"
   },
   "gdy666/lucky": {
-    "stars": 8453,
+    "stars": 8452,
     "lang": "Go",
     "license": "MIT",
     "desc": "软硬路由公网神器,ipv6/ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,rclone,ftp,webdav,filebrowser",
@@ -1454,7 +1454,7 @@
     "category": "learn"
   },
   "mengxi-ream/read-frog": {
-    "stars": 10688,
+    "stars": 10696,
     "lang": "TypeScript",
     "license": "GPL-3.0",
     "desc": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代",
@@ -1502,7 +1502,7 @@
     "category": "uncategorized"
   },
   "deezertidal/shadowrocket-rules": {
-    "stars": 6867,
+    "stars": 6868,
     "lang": "JavaScript",
     "license": "-",
     "desc": "小火箭 shadowrocket 配置文件 模块 脚本 module sgmodule 图文教程 规则 分流 破解 解锁",
@@ -1511,7 +1511,7 @@
     "category": "selfhost"
   },
   "tashfeenahmed/freellmapi": {
-    "stars": 64370,
+    "stars": 64680,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
@@ -1520,7 +1520,7 @@
     "category": "api-proxy"
   },
   "OpenCut-app/OpenCut": {
-    "stars": 100274,
+    "stars": 100325,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "The open-source CapCut alternative",
@@ -1533,7 +1533,7 @@
     "category": "uncategorized"
   },
   "jbiaojerry/ebook-treasure-chest": {
-    "stars": 25405,
+    "stars": 25436,
     "lang": "Python",
     "license": "-",
     "desc": "欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满足你的需求。 该库涵盖了帆书app(原樊登读书)、微信读书、京东读书、喜马拉雅等读书app的大部分电子书。",
@@ -1559,7 +1559,7 @@
     "category": "agent-skills"
   },
   "TauricResearch/TradingAgents": {
-    "stars": 126055,
+    "stars": 126118,
     "lang": "TypeScript",
     "license": "Apache-2.0",
     "desc": "TradingAgents: Towards Agentic Finance Research",
@@ -1567,6 +1567,7 @@
     "topics": [
       "agent",
       "finance",
+      "investment",
       "llm",
       "multiagent",
       "trading"
@@ -1574,7 +1575,7 @@
     "category": "finance"
   },
   "wbh604/UZI-Skill": {
-    "stars": 7803,
+    "stars": 7807,
     "lang": "Python",
     "license": "MIT",
     "desc": "冰冷的钱就这样流进我温暖的口袋-游资（UZI）Skills — 让我们欢迎，股海贼王！66位投资大佬帮你看盘 · 22维数据 × 180条量化规则 × 17种机构分析方法 · A股/港股/美股 ",
@@ -1592,7 +1593,7 @@
     "category": "agent-skills"
   },
   "juewuy/ShellCrash": {
-    "stars": 13744,
+    "stars": 13746,
     "lang": "Shell",
     "license": "GPL-3.0",
     "desc": "Run sing-box/mihomo as client in shell",
@@ -1601,7 +1602,7 @@
     "category": "uncategorized"
   },
   "wttwins/wrong-notebook": {
-    "stars": 900,
+    "stars": 901,
     "lang": "TypeScript",
     "license": "-",
     "desc": "一个基于AI的学生错题本",
@@ -1610,7 +1611,7 @@
     "category": "uncategorized"
   },
   "iab0x00/ProxyRules": {
-    "stars": 861,
+    "stars": 862,
     "lang": "-",
     "license": "-",
     "desc": "-",
@@ -1624,7 +1625,7 @@
     "category": "selfhost"
   },
   "LOWERTOP/Shadowrocket": {
-    "stars": 5675,
+    "stars": 5679,
     "lang": "HTML",
     "license": "-",
     "desc": "Shadowrocket 使用手册 补完计划",
@@ -1635,7 +1636,7 @@
     "category": "selfhost"
   },
   "LOWERTOP/Shadowrocket-First": {
-    "stars": 5879,
+    "stars": 5884,
     "lang": "-",
     "license": "-",
     "desc": "小火箭配色与配置",
@@ -1654,7 +1655,7 @@
     "category": "selfhost"
   },
   "Panniantong/Agent-Reach": {
-    "stars": 119478,
+    "stars": 119698,
     "lang": "Python",
     "license": "MIT",
     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
@@ -1695,7 +1696,7 @@
     "category": "ai-agent"
   },
   "2dust/v2rayN": {
-    "stars": 122584,
+    "stars": 122638,
     "lang": "C#",
     "license": "GPL-3.0",
     "desc": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
@@ -1716,7 +1717,7 @@
     "category": "uncategorized"
   },
   "teslamate-org/teslamate": {
-    "stars": 9382,
+    "stars": 9391,
     "lang": "Elixir",
     "license": "AGPL-3.0",
     "desc": "A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld]",
@@ -1743,7 +1744,7 @@
     "category": "uncategorized"
   },
   "Thysrael/Horizon": {
-    "stars": 15861,
+    "stars": 15887,
     "lang": "Python",
     "license": "MIT",
     "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
@@ -1782,7 +1783,7 @@
     "category": "agent-skills"
   },
   "JCodesMore/ai-website-cloner-template": {
-    "stars": 41012,
+    "stars": 41039,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "Clone any website with one command using AI coding agents",
@@ -1811,7 +1812,7 @@
     "category": "ai-agent"
   },
   "byoungd/up": {
-    "stars": 71379,
+    "stars": 71409,
     "lang": "JavaScript",
     "license": "NOASSERTION",
     "desc": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
@@ -1828,7 +1829,7 @@
     "category": "learn"
   },
   "mattpocock/skills": {
-    "stars": 344634,
+    "stars": 345203,
     "lang": "Shell",
     "license": "MIT",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
@@ -1837,7 +1838,7 @@
     "category": "uncategorized"
   },
   "Graphify-Labs/graphify": {
-    "stars": 159639,
+    "stars": 160012,
     "lang": "Python",
     "license": "Apache-2.0",
     "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
@@ -1885,7 +1886,7 @@
     "category": "uncategorized"
   },
   "mvanhorn/last30days-skill": {
-    "stars": 83341,
+    "stars": 83640,
     "lang": "Python",
     "license": "MIT",
     "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -1915,7 +1916,7 @@
     "category": "agent-skills"
   },
   "virgiliojr94/book-to-skill": {
-    "stars": 40176,
+    "stars": 40231,
     "lang": "Python",
     "license": "MIT",
     "desc": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
@@ -1938,7 +1939,7 @@
     "category": "ai-agent"
   },
   "infiniflow/ragflow": {
-    "stars": 95435,
+    "stars": 95463,
     "lang": "Go",
     "license": "Apache-2.0",
     "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
@@ -1964,7 +1965,7 @@
     "category": "ai-agent"
   },
   "JuliusBrussee/caveman": {
-    "stars": 126101,
+    "stars": 126260,
     "lang": "Go",
     "license": "Apache-2.0",
     "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
@@ -1993,7 +1994,7 @@
     "category": "design"
   },
   "hasaneyldrm/exercises-dataset": {
-    "stars": 24434,
+    "stars": 24446,
     "lang": "HTML",
     "license": "NOASSERTION",
     "desc": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step instructions in 6 languages. The exercise data layer behind the LogPress app.",
@@ -2013,7 +2014,7 @@
     "category": "uncategorized"
   },
   "chenyme/grok2api": {
-    "stars": 7931,
+    "stars": 7934,
     "lang": "Go",
     "license": "MIT",
     "desc": "Multi-account API gateway for Grok Build, Grok Web, and Grok Console",
@@ -2029,7 +2030,7 @@
     "category": "api-proxy"
   },
   "OpenByteInc/QuantDinger": {
-    "stars": 14320,
+    "stars": 14336,
     "lang": "Python",
     "license": "Apache-2.0",
     "desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
@@ -2059,7 +2060,7 @@
     "category": "finance"
   },
   "oblien/openship": {
-    "stars": 15530,
+    "stars": 15545,
     "lang": "TypeScript",
     "license": "Apache-2.0",
     "desc": "Self-hosted deployment platform",
@@ -2073,7 +2074,7 @@
     "category": "uncategorized"
   },
   "OthmanAdi/planning-with-files": {
-    "stars": 28487,
+    "stars": 28514,
     "lang": "Shell",
     "license": "MIT",
     "desc": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
@@ -2103,7 +2104,7 @@
     "category": "agent-skills"
   },
   "permissionlesstech/bitchat": {
-    "stars": 37315,
+    "stars": 37324,
     "lang": "Swift",
     "license": "Unlicense",
     "desc": "bluetooth mesh chat, IRC vibes",
@@ -2123,7 +2124,7 @@
     "category": "uncategorized"
   },
   "earendil-works/pi": {
-    "stars": 126682,
+    "stars": 126831,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
@@ -2132,7 +2133,7 @@
     "category": "ai-agent"
   },
   "HKUDS/DeepTutor": {
-    "stars": 66852,
+    "stars": 66985,
     "lang": "Python",
     "license": "Apache-2.0",
     "desc": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
@@ -2151,7 +2152,7 @@
     "category": "agent-skills"
   },
   "agegr/pi-web": {
-    "stars": 8668,
+    "stars": 8672,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "Web UI for the pi coding agent",
@@ -2160,7 +2161,7 @@
     "category": "ai-agent"
   },
   "can1357/oh-my-pi": {
-    "stars": 40965,
+    "stars": 41020,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
@@ -2194,7 +2195,7 @@
     "category": "uncategorized"
   },
   "liketrek/TREK": {
-    "stars": 16253,
+    "stars": 16268,
     "lang": "TypeScript",
     "license": "AGPL-3.0",
     "desc": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
@@ -2223,7 +2224,7 @@
     "category": "uncategorized"
   },
   "YTwsy/OpenSurge-for-Mac": {
-    "stars": 3053,
+    "stars": 3056,
     "lang": "Go",
     "license": "GPL-3.0",
     "desc": "Surge-style whole-home gateway and control plane for macOS with IPv4/IPv6 support— mihomo TUN, dnsmasq-powered DHCP/DNS, per-device routing, and an agent-friendly validation workspace.",
@@ -2249,7 +2250,7 @@
     "category": "uncategorized"
   },
   "alielsokary/CaskHub": {
-    "stars": 1535,
+    "stars": 1536,
     "lang": "Swift",
     "license": "MIT",
     "desc": "Native GUI for Homebrew Casks",
@@ -2265,7 +2266,7 @@
     "category": "uncategorized"
   },
   "daimon3332/address": {
-    "stars": 2356,
+    "stars": 2357,
     "lang": "JavaScript",
     "license": "MIT",
     "desc": "A self-hosted address and synthetic test-profile generator for 27 countries and regions, built from real open-data streets, administrative areas, coordinates, and postcodes. Supports multilingual output, IP-nearby generation, map previews, and API access. 基于真实开放数据的自托管地址与合成测试资料生成器，覆盖 27 个国家和地区，支持多语言地址、IP 附近生成、地图预览与 API 调用",
@@ -2280,7 +2281,7 @@
     "category": "uncategorized"
   },
   "fxyadela/write-then-publish": {
-    "stars": 627,
+    "stars": 656,
     "lang": "JavaScript",
     "license": "NOASSERTION",
     "desc": "本地优先的中文内容排版工具：把 Markdown 转成小红书图文卡片、公众号长文和可下载图片，并支持 Obsidian 工作流。",
@@ -2298,7 +2299,7 @@
     "category": "obsidian"
   },
   "msitarzewski/agency-agents": {
-    "stars": 174135,
+    "stars": 174297,
     "lang": "Shell",
     "license": "MIT",
     "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
@@ -2307,7 +2308,7 @@
     "category": "agent-skills"
   },
   "firecrawl/anydoc": {
-    "stars": 23946,
+    "stars": 23950,
     "lang": "Rust",
     "license": "MIT",
     "desc": "Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.",
@@ -2316,7 +2317,7 @@
     "category": "rss"
   },
   "deepseek-ai/deepseek-harness": {
-    "stars": 293317,
+    "stars": 293690,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "DeepSeek Harness: Everything is a Plugin.",
@@ -2330,7 +2331,7 @@
     "category": "ai-agent"
   },
   "Tianyu199509/DeskBox": {
-    "stars": 10722,
+    "stars": 10777,
     "lang": "C#",
     "license": "GPL-3.0",
     "desc": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
@@ -2359,7 +2360,7 @@
     "category": "uncategorized"
   },
   "xmanrui/dsh-im": {
-    "stars": 4054,
+    "stars": 4057,
     "lang": "JavaScript",
     "license": "MIT",
     "desc": "通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和WhatsApp）。 Connect IM bots to DeepSeek Harness via QR code or credentials (9 channels).",
@@ -2384,7 +2385,7 @@
     "category": "ai-agent"
   },
   "666shen/tcp-dashboard": {
-    "stars": 298,
+    "stars": 297,
     "lang": "Shell",
     "license": "MIT",
     "desc": "VPS的TCP深度调优面板",
@@ -2402,7 +2403,7 @@
     "category": "selfhost"
   },
   "yding-git/personal-edge-proxy": {
-    "stars": 1277,
+    "stars": 1278,
     "lang": "-",
     "license": "MIT",
     "desc": "A practical multi-inbound, multi-outbound personal proxy setup with Xray, Hysteria2, REALITY Vision, WARP and optional static SOCKS5 routing.",
@@ -2411,7 +2412,7 @@
     "category": "uncategorized"
   },
   "panxunying/ai-coding-welfare": {
-    "stars": 1523,
+    "stars": 1526,
     "lang": "JavaScript",
     "license": "MIT",
     "desc": "AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的 API 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价格每 6 小时自动更新，附一键配置脚本 | Free Claude Code & Codex API credits directory",
@@ -2441,7 +2442,7 @@
     "category": "api-proxy"
   },
   "tailscale/tailcat": {
-    "stars": 12418,
+    "stars": 12442,
     "lang": "Go",
     "license": "BSD-3-Clause",
     "desc": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
@@ -2450,7 +2451,7 @@
     "category": "uncategorized"
   },
   "EbookFoundation/free-programming-books": {
-    "stars": 403613,
+    "stars": 403665,
     "lang": "Python",
     "license": "CC-BY-4.0",
     "desc": ":books: Freely available programming books",
@@ -2465,7 +2466,7 @@
     "category": "uncategorized"
   },
   "TokenRhythm/opensquilla": {
-    "stars": 7185,
+    "stars": 7182,
     "lang": "Python",
     "license": "Apache-2.0",
     "desc": "OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density",
@@ -2486,7 +2487,7 @@
     "category": "ai-agent"
   },
   "Jarvis322/macos-sysdata": {
-    "stars": 2485,
+    "stars": 2491,
     "lang": "Swift",
     "license": "NOASSERTION",
     "desc": "See what is really inside macOS System Data and delete it item by item. A free menu bar app that explains every category and shows each command before it runs.",
@@ -2530,7 +2531,7 @@
     "category": "obsidian"
   },
   "zhihui-hu/one-ip": {
-    "stars": 1315,
+    "stars": 1316,
     "lang": "TypeScript",
     "license": "AGPL-3.0",
     "desc": "瞬息洞察 IP 纯净底色与风险评级。仅需一键探寻，物理坐标、机房源流与代理轨迹尽收眼底。一站式 IP 与网络诊断工具箱：查询归属、ASN、信誉与风险，检测网络出口、DNS/CDN、浏览器指纹与 WebRTC，聚合 AI 服务状态。",
@@ -2558,7 +2559,7 @@
     "category": "uncategorized"
   },
   "bannedbook/fanqiang": {
-    "stars": 58944,
+    "stars": 58968,
     "lang": "Kotlin",
     "license": "-",
     "desc": "翻墙-科学上网",
@@ -2588,7 +2589,7 @@
     "category": "uncategorized"
   },
   "TapXWorld/ChinaTextbook": {
-    "stars": 85741,
+    "stars": 85757,
     "lang": "-",
     "license": "-",
     "desc": "所有小初高、大学PDF教材。",
@@ -2645,7 +2646,7 @@
     "category": "uncategorized"
   },
   "liandu2024/Open-Box": {
-    "stars": 3053,
+    "stars": 3056,
     "lang": "Shell",
     "license": "NOASSERTION",
     "desc": "Open-Box 一体化透明代理：OpenWrt / Debian / Ubuntu / Docker；自有程序闭源，第三方组件遵守原许可。",
@@ -2654,7 +2655,7 @@
     "category": "uncategorized"
   },
   "Loyalsoldier/geoip": {
-    "stars": 6798,
+    "stars": 6800,
     "lang": "Go",
     "license": "CC-BY-SA-4.0",
     "desc": "🌚 🌍 🌝 GeoIP 增强版，自由定制多种格式 GeoIP 文件，包括但不限于 V2Ray dat 格式文件 geoip.dat、MaxMind mmdb 格式文件、sing-box SRS 格式文件、mihomo MRS 格式文件、Clash ruleset、Surge ruleset、Nginx allow & deny 规则文件等。Enhanced edition of GeoIP for Nginx, V2Ray, Xray-core, Clash, mihomo, sing-box, Shadowrocket, Quantumult X, Surge, hysteria, Trojan-Go, dae, etc.",
@@ -2684,7 +2685,7 @@
     "category": "selfhost"
   },
   "dmoshehun-prog/learn-from-materials": {
-    "stars": 1612,
+    "stars": 1629,
     "lang": "Python",
     "license": "MIT",
     "desc": "Turn PDFs, books and papers into interactive learning webpages｜将复杂材料转化为可追溯、可测验、可做笔记的学习网页",
@@ -2713,7 +2714,7 @@
     "category": "uncategorized"
   },
   "EKKOLearnAI/ekko-studio": {
-    "stars": 11950,
+    "stars": 11961,
     "lang": "TypeScript",
     "license": "NOASSERTION",
     "desc": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
@@ -2754,7 +2755,7 @@
     "category": "ai-agent"
   },
   "openbq-org/OpenBB": {
-    "stars": 76257,
+    "stars": 76290,
     "lang": "Python",
     "license": "NOASSERTION",
     "desc": "Open Data Platform for analysts, quants and AI agents.",
@@ -2777,7 +2778,7 @@
     "category": "finance"
   },
   "codewhale-hq/Codewhale": {
-    "stars": 41240,
+    "stars": 41243,
     "lang": "Rust",
     "license": "MIT",
     "desc": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
@@ -2805,7 +2806,7 @@
     "category": "agent-skills"
   },
   "zerobrewhq/zerobrew": {
-    "stars": 8288,
+    "stars": 8289,
     "lang": "Rust",
     "license": "Apache-2.0",
     "desc": "An up to 10x faster Homebrew client",
@@ -2814,7 +2815,7 @@
     "category": "uncategorized"
   },
   "zhaoolee/notes": {
-    "stars": 357,
+    "stars": 358,
     "lang": "TypeScript",
     "license": "Apache-2.0",
     "desc": "开源版锤子便签，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持多租户，一键生成公众号格式，支持导出便签为图片",
@@ -2827,7 +2828,7 @@
     "category": "design"
   },
   "alejandrobujan/tendedero": {
-    "stars": 3564,
+    "stars": 3570,
     "lang": "Swift",
     "license": "NOASSERTION",
     "desc": "Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it.",
@@ -2850,7 +2851,7 @@
     "category": "uncategorized"
   },
   "abue-ammar/tinycast": {
-    "stars": 10391,
+    "stars": 10409,
     "lang": "Swift",
     "license": "NOASSERTION",
     "desc": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
@@ -2869,7 +2870,7 @@
     "category": "uncategorized"
   },
   "bowenliang123/dsh-context": {
-    "stars": 5755,
+    "stars": 5766,
     "lang": "TypeScript",
     "license": "Apache-2.0",
     "desc": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。",
@@ -2885,7 +2886,7 @@
     "category": "ai-agent"
   },
   "aimod-cc/Agent2API": {
-    "stars": 3600,
+    "stars": 3642,
     "lang": "Rust",
     "license": "AGPL-3.0",
     "desc": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
@@ -2904,7 +2905,7 @@
     "category": "selfhost"
   },
   "cheaper-inference/OmniRoute": {
-    "stars": 93459,
+    "stars": 93588,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
@@ -2934,7 +2935,7 @@
     "category": "api-proxy"
   },
   "peach-mitao/peach": {
-    "stars": 15784,
+    "stars": 15949,
     "lang": "Python",
     "license": "AGPL-3.0",
     "desc": "Peach: Local-first video metadata scraper and media manager.",
@@ -2951,7 +2952,7 @@
     "category": "uncategorized"
   },
   "designfuchen/word-atlas": {
-    "stars": 5819,
+    "stars": 5835,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio and FSRS review. Open-source app + CC BY 4.0 dataset.",
@@ -2973,7 +2974,7 @@
     "category": "uncategorized"
   },
   "cathrynlavery/diagram-design": {
-    "stars": 81421,
+    "stars": 81601,
     "lang": "HTML",
     "license": "MIT",
     "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
@@ -2991,7 +2992,7 @@
     "category": "agent-skills"
   },
   "78/xiaozhi-esp32": {
-    "stars": 34482,
+    "stars": 34509,
     "lang": "C++",
     "license": "MIT",
     "desc": "An MCP-based chatbot | 一个基于MCP的聊天机器人",
@@ -3004,7 +3005,7 @@
     "category": "uncategorized"
   },
   "chadyi/StudyOnTV": {
-    "stars": 1967,
+    "stars": 1972,
     "lang": "Kotlin",
     "license": "NOASSERTION",
     "desc": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
@@ -3034,7 +3035,7 @@
     "category": "uncategorized"
   },
   "wquguru/cicada": {
-    "stars": 4463,
+    "stars": 4509,
     "lang": "Swift",
     "license": "Apache-2.0",
     "desc": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
@@ -3057,7 +3058,7 @@
     "category": "uncategorized"
   },
   "iChochy/NCE": {
-    "stars": 4676,
+    "stars": 4680,
     "lang": "JavaScript",
     "license": "MIT",
     "desc": "《新概念英语》全四册在线课文朗读、单句点读、中英对照",
@@ -3070,7 +3071,7 @@
     "category": "learn"
   },
   "hehonghui/awesome-english-ebooks": {
-    "stars": 40406,
+    "stars": 40419,
     "lang": "CSS",
     "license": "-",
     "desc": "经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新",
@@ -3086,7 +3087,7 @@
     "category": "learn"
   },
   "ZuodaoTech/everyone-can-use-english": {
-    "stars": 40037,
+    "stars": 40050,
     "lang": "TypeScript",
     "license": "GPL-3.0",
     "desc": "人人都能用英语",
@@ -3095,7 +3096,7 @@
     "category": "learn"
   },
   "nexu-io/openmotion": {
-    "stars": 19572,
+    "stars": 19681,
     "lang": "TypeScript",
     "license": "Apache-2.0",
     "desc": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
@@ -3125,7 +3126,7 @@
     "category": "agent-skills"
   },
   "obsidianmd/obsidian-skills": {
-    "stars": 58014,
+    "stars": 58234,
     "lang": "Shell",
     "license": "MIT",
     "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
@@ -3155,7 +3156,7 @@
     "category": "obsidian"
   },
   "imraywang/openbean": {
-    "stars": 85,
+    "stars": 86,
     "lang": "Swift",
     "license": "Apache-2.0",
     "desc": "Open-source local driver for the soundcore Work (D3200) recorder: BLE/Wi-Fi, decryption, live audio. Not affiliated with Anker.",
@@ -3182,7 +3183,7 @@
     "category": "obsidian"
   },
   "tacshi/Soundcore": {
-    "stars": 371,
+    "stars": 372,
     "lang": "Dart",
     "license": "MIT",
     "desc": "soundcore Work（安克 AI 录音豆 / D3200）本地管理 App：BLE 配对连接、录音管理、AI 实时转写、Wi-Fi SoftAP 批量导出",
@@ -3201,7 +3202,7 @@
     "category": "uncategorized"
   },
   "0xCoach/TaoSheng": {
-    "stars": 569,
+    "stars": 570,
     "lang": "Kotlin",
     "license": "NOASSERTION",
     "desc": "涛声 TaoSheng：24小时人生上下文记录，用一部手机全天收音 → 转写 → 认人 → AI 整理成待办与记忆，夜里的鼾声、梦话也记录。无需硬件、无需账号，数据只在你手机里。",
@@ -3223,7 +3224,7 @@
     "category": "uncategorized"
   },
   "RabbittuX/purrge": {
-    "stars": 618,
+    "stars": 620,
     "lang": "Python",
     "license": "NOASSERTION",
     "desc": "🐾 Purrge — macOS AI 磁盘清理工具，支持 Claude Code 和 Codex：空间不足时提醒，AI 逐项判断能清什么，你勾选确认后才清理",
@@ -3238,7 +3239,7 @@
     "category": "ai-agent"
   },
   "dingxiaopi/clash-verge-static-ip": {
-    "stars": 151,
+    "stars": 154,
     "lang": "JavaScript",
     "license": "MIT",
     "desc": "Clash Verge Rev 电脑版静态 IP 分流脚本，支持 X、AI 和 YouTube 分流及自动选线",
@@ -3256,7 +3257,7 @@
     "category": "uncategorized"
   },
   "Tencent/LoopForge": {
-    "stars": 6634,
+    "stars": 6643,
     "lang": "Go",
     "license": "NOASSERTION",
     "desc": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
@@ -3306,7 +3307,7 @@
     "category": "learn"
   },
   "andyhuo520/digital-human-koubo": {
-    "stars": 2339,
+    "stars": 2341,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
@@ -3315,7 +3316,7 @@
     "category": "agent-skills"
   },
   "zephyr4123/snug": {
-    "stars": 1947,
+    "stars": 1962,
     "lang": "Swift",
     "license": "MIT",
     "desc": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library.",
@@ -3345,7 +3346,7 @@
     "category": "uncategorized"
   },
   "joeseesun/subcast": {
-    "stars": 424,
+    "stars": 425,
     "lang": "TypeScript",
     "license": "AGPL-3.0",
     "desc": "海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App | Bilingual subtitles, deep reads and AI Q&A for overseas podcasts and YouTube",
@@ -3365,16 +3366,16 @@
     "category": "uncategorized"
   },
   "0xkaka/homeport": {
-    "stars": 956,
+    "stars": 969,
     "lang": "HTML",
     "license": "-",
-    "desc": "-",
+    "desc": "把你的万人机场改造成住宅IP",
     "url": "https://github.com/0xkaka/homeport",
     "topics": [],
     "category": "uncategorized"
   },
   "kingcharleslzy-ai/dsh-purge": {
-    "stars": 17059,
+    "stars": 17274,
     "lang": "JavaScript",
     "license": "MIT",
     "desc": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
@@ -3395,7 +3396,7 @@
     "category": "ai-agent"
   },
   "stablyai/orca": {
-    "stars": 174068,
+    "stars": 176424,
     "lang": "TypeScript",
     "license": "MIT",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -3425,7 +3426,7 @@
     "category": "selfhost"
   },
   "Hut-hzf/ung220z-tool": {
-    "stars": 7910,
+    "stars": 8068,
     "lang": "Python",
     "license": "MIT",
     "desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
@@ -3434,7 +3435,7 @@
     "category": "uncategorized"
   },
   "n0de-sudo/Perfect-Rules": {
-    "stars": 3842,
+    "stars": 3849,
     "lang": "JavaScript",
     "license": "-",
     "desc": "V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。",
@@ -3443,7 +3444,7 @@
     "category": "uncategorized"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
-    "stars": 97008,
+    "stars": 97402,
     "lang": "JavaScript",
     "license": "NOASSERTION",
     "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
@@ -3463,7 +3464,7 @@
     "category": "api-proxy"
   },
   "baidu/Unlimited-SVG": {
-    "stars": 4738,
+    "stars": 4891,
     "lang": "Python",
     "license": "MIT",
     "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
@@ -3472,7 +3473,7 @@
     "category": "uncategorized"
   },
   "hindsightai/hindsight": {
-    "stars": 69956,
+    "stars": 71039,
     "lang": "Python",
     "license": "MIT",
     "desc": "Hindsight: Agent Memory That Learns",
@@ -3486,7 +3487,7 @@
     "category": "ai-agent"
   },
   "heartleo/zlib": {
-    "stars": 5672,
+    "stars": 5719,
     "lang": "Go",
     "license": "MIT",
     "desc": "A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.",
@@ -3516,7 +3517,7 @@
     "category": "selfhost"
   },
   "WANGXIN-567/weread-book-exporter": {
-    "stars": 1080,
+    "stars": 1087,
     "lang": "Python",
     "license": "MIT",
     "desc": "📚 微信读书无损全书导出工具 — 一键导出双字体精排 PDF / EPUB / 纯 Markdown 笔记（适配 Obsidian & Notion），攻克网页端翻页漏字问题。",
@@ -3535,7 +3536,7 @@
     "category": "notion"
   },
   "flectar/mail": {
-    "stars": 3923,
+    "stars": 4021,
     "lang": "Rust",
     "license": "AGPL-3.0",
     "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
