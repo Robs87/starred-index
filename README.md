@@ -1,7 +1,7 @@
 # ⭐ 我的 GitHub Starred Repos 分类索引
 
 
-> 自动同步 · 共 208 个仓库 · 最后更新：2026-12-13 06:08 UTC
+> 自动同步 · 共 208 个仓库 · 最后更新：2026-12-14 05:58 UTC
 
 
 ---
@@ -10,86 +10,86 @@
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,953 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory,... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 294,142 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 271,229 | Python | The agent that grows with you |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,793 | Rust | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCod... |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 143,807 | TypeScript | Ship agent-written code you can trust: review, QA, a destructive-command guar... |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | 126,924 | TypeScript | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 126,436 | Go | why use many token when few token do trick. Skill + local proxy for coding ag... |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,484 | Go | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) e... |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 72,088 | Python | Hindsight: Agent Memory That Learns |
-| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 60,927 | Python | The best-benchmarked open-source AI memory system. And it's free. |
-| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60,564 | Go | Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as... |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,594 | Python | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge R... |
-| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 41,075 | TypeScript | Clone any website with one command using AI coding agents |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41,068 | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 40,272 | Python | Turn books and documents into structured, on-demand Agent Skills — ready to s... |
-| [garrytan/gbrain](https://github.com/garrytan/gbrain) | 34,273 | TypeScript | Garry's Opinionated OpenClaw/Hermes Agent Brain |
-| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 17,483 | JavaScript | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 /... |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 15,904 | Python | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chin... |
-| [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | 12,625 | TypeScript | Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-... |
-| [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 10,704 | TypeScript | 🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Tra... |
-| [agegr/pi-web](https://github.com/agegr/pi-web) | 8,679 | TypeScript | Web UI for the pi coding agent |
-| [TokenRhythm/opensquilla](https://github.com/TokenRhythm/opensquilla) | 7,182 | Python | OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence ... |
-| [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 5,775 | TypeScript | DeepSeek Harness officially recommended - a context insight plugin, for conte... |
-| [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | 4,065 | JavaScript | 通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和... |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 322,537 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory,... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 294,617 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 271,803 | Python | The agent that grows with you |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 161,039 | Rust | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCod... |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 143,919 | TypeScript | Ship agent-written code you can trust: review, QA, a destructive-command guar... |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | 127,034 | TypeScript | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 126,619 | Go | why use many token when few token do trick. Skill + local proxy for coding ag... |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,517 | Go | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) e... |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 72,701 | Python | Hindsight: Agent Memory That Learns |
+| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 60,931 | Python | The best-benchmarked open-source AI memory system. And it's free. |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60,623 | Go | Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as... |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,631 | Python | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge R... |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41,106 | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
+| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 41,095 | TypeScript | Clone any website with one command using AI coding agents |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 40,317 | Python | Turn books and documents into structured, on-demand Agent Skills — ready to s... |
+| [garrytan/gbrain](https://github.com/garrytan/gbrain) | 34,319 | TypeScript | Garry's Opinionated OpenClaw/Hermes Agent Brain |
+| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 17,755 | JavaScript | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 /... |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 15,932 | Python | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chin... |
+| [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | 12,631 | TypeScript | Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-... |
+| [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 10,712 | TypeScript | 🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Tra... |
+| [agegr/pi-web](https://github.com/agegr/pi-web) | 8,691 | TypeScript | Web UI for the pi coding agent |
+| [TokenRhythm/opensquilla](https://github.com/TokenRhythm/opensquilla) | 7,183 | Python | OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence ... |
+| [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 5,792 | TypeScript | DeepSeek Harness officially recommended - a context insight plugin, for conte... |
+| [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | 4,074 | JavaScript | 通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和... |
 | [nexu-io/nexu](https://github.com/nexu-io/nexu) | 3,297 | TypeScript | The simplest desktop client for OpenClaw 🦞 — bridge your Agent to WeChat, Fei... |
-| [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | 1,237 | TypeScript | Unlimited memory for OpenClaw |
+| [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | 1,238 | TypeScript | Unlimited memory for OpenClaw |
 | [zylos-ai/zylos-core](https://github.com/zylos-ai/zylos-core) | 1,171 | JavaScript | 🐙 Give your AI a life — open-source agent infrastructure for team collaboration. |
-| [RabbittuX/purrge](https://github.com/RabbittuX/purrge) | 623 | Python | 🐾 Purrge — macOS AI 磁盘清理工具，支持 Claude Code 和 Codex：空间不足时提醒，AI 逐项判断能清什么，你勾选确认后才清理 |
-| [coderzc/open-xiaoai-bridge](https://github.com/coderzc/open-xiaoai-bridge) | 504 | Python | 小爱音箱与外部 AI 服务（OpenClaw、小智 AI 等）的桥接器 |
+| [RabbittuX/purrge](https://github.com/RabbittuX/purrge) | 625 | Python | 🐾 Purrge — macOS AI 磁盘清理工具，支持 Claude Code 和 Codex：空间不足时提醒，AI 逐项判断能清什么，你勾选确认后才清理 |
+| [coderzc/open-xiaoai-bridge](https://github.com/coderzc/open-xiaoai-bridge) | 506 | Python | 小爱音箱与外部 AI 服务（OpenClaw、小智 AI 等）的桥接器 |
 | [itsmostafa/system-one-connector](https://github.com/itsmostafa/system-one-connector) | 367 | Go | System One MCP connector to evaluate anything fast and cheap. Give your AI ag... |
 
 ## 🔌 API 中转 & LLM 工具链
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 97,747 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型—... |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 93,759 | TypeScript | ~11.8B free tokens a month. 423 providers, 66 with free access. 284 free mode... |
-| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 65,006 | TypeScript | 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoi... |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | 47,339 | Go | Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。 |
-| [chenyme/grok2api](https://github.com/chenyme/grok2api) | 7,931 | Go | Multi-account API gateway for Grok Build, Grok Web, and Grok Console |
-| [looplj/axonhub](https://github.com/looplj/axonhub) | 5,544 | Go | ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover,... |
-| [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center) | 4,873 | TypeScript | This is a WebUI interface based on CLI-Proxy-API, designed to simplify config... |
-| [icebear0828/codex-proxy](https://github.com/icebear0828/codex-proxy) | 1,875 | TypeScript | OpenAI-compatible proxy for ChatGPT Codex Responses API |
-| [ka-pi-ba-la/AIbijia](https://github.com/ka-pi-ba-la/AIbijia) | 1,735 | - | 分享便宜靠谱Token，抹平信息差 |
-| [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare) | 1,528 | JavaScript | AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的 API 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价... |
-| [Willxup/cpa-usage-keeper](https://github.com/Willxup/cpa-usage-keeper) | 1,346 | Go | Standalone CliProxyAPI usage tracker with SQLite persistence and built-in das... |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 98,056 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型—... |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 93,952 | TypeScript | ~11.8B free tokens a month. 505 providers, 76 with free access. 297 free mode... |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 65,321 | TypeScript | 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoi... |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | 47,397 | Go | Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。 |
+| [chenyme/grok2api](https://github.com/chenyme/grok2api) | 7,930 | Go | Multi-account API gateway for Grok Build, Grok Web, and Grok Console |
+| [looplj/axonhub](https://github.com/looplj/axonhub) | 5,548 | Go | ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover,... |
+| [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center) | 4,872 | TypeScript | This is a WebUI interface based on CLI-Proxy-API, designed to simplify config... |
+| [icebear0828/codex-proxy](https://github.com/icebear0828/codex-proxy) | 1,876 | TypeScript | OpenAI-compatible proxy for ChatGPT Codex Responses API |
+| [ka-pi-ba-la/AIbijia](https://github.com/ka-pi-ba-la/AIbijia) | 1,738 | - | 分享便宜靠谱Token，抹平信息差 |
+| [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare) | 1,544 | JavaScript | AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的 API 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价... |
+| [Willxup/cpa-usage-keeper](https://github.com/Willxup/cpa-usage-keeper) | 1,349 | Go | Standalone CliProxyAPI usage tracker with SQLite persistence and built-in das... |
 
 ## 📚 Agent Skills 合集 & 教程
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [obra/superpowers](https://github.com/obra/superpowers) | 336,959 | Shell | An agentic skills framework & software development methodology that works. |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 240,712 | - | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej ... |
-| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 174,468 | Shell | A complete AI agency at your fingertips - From frontend wizards to Reddit com... |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 160,334 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a quer... |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 83,932 | Python | The #1 agentic social search engine. AI agent skill that researches any topic... |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 81,769 | HTML | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fact... |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 67,103 | Python | DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptuto... |
-| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 60,566 | Python | Academic Research Skills for Claude Code: research → write → review → revise ... |
-| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 48,004 | Python | A visual, example-driven guide to Claude Code — from basic concepts to advanc... |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,251 | Rust | Open-source Rust coding agent for terminal, web, and desktop. Any model, mult... |
-| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 40,336 | Python | 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks. |
-| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,636 | - | A community collection of OpenClaw use cases for making life easier. |
-| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,538 | Shell | Planning with Files (PWF) is a Markdown planning skill for AI coding agents. ... |
-| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 23,673 | Python | 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、nea... |
-| [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,669 | Shell | 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 ... |
-| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 19,750 | TypeScript | The open-source Claude Motion & CapCut alternative. Turn a reference video in... |
-| [larksuite/cli](https://github.com/larksuite/cli) | 18,387 | Go | The official Lark/飞书 CLI tool, maintained by the larksuite team — built for h... |
-| [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) | 11,977 | TypeScript | Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and v... |
-| [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill) | 7,277 | HTML | 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonom... |
-| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | 6,665 | Go | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex... |
-| [alchaincyf/hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book) | 5,113 | Python | Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 337,447 | Shell | An agentic skills framework & software development methodology that works. |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 241,002 | - | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej ... |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 175,189 | Shell | A complete AI agency at your fingertips - From frontend wizards to Reddit com... |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 160,679 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a quer... |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 84,209 | Python | The #1 agentic social search engine. AI agent skill that researches any topic... |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 81,964 | HTML | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fact... |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 67,297 | Python | DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptuto... |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 60,698 | Python | Academic Research Skills for Claude Code: research → write → review → revise ... |
+| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 48,016 | Python | A visual, example-driven guide to Claude Code — from basic concepts to advanc... |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,253 | Rust | Open-source Rust coding agent for terminal, web, and desktop. Any model, mult... |
+| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 40,397 | Python | 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks. |
+| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,633 | - | A community collection of OpenClaw use cases for making life easier. |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,559 | Shell | Planning with Files (PWF) is a Markdown planning skill for AI coding agents. ... |
+| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 23,762 | Python | 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、nea... |
+| [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,694 | Shell | 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 ... |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 19,843 | TypeScript | The open-source Claude Motion & CapCut alternative. Turn a reference video in... |
+| [larksuite/cli](https://github.com/larksuite/cli) | 18,394 | Go | The official Lark/飞书 CLI tool, maintained by the larksuite team — built for h... |
+| [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) | 11,992 | TypeScript | Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and v... |
+| [alchaincyf/darwin-skill](https://github.com/alchaincyf/darwin-skill) | 7,290 | HTML | 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonom... |
+| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | 6,701 | Go | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex... |
+| [alchaincyf/hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book) | 5,115 | Python | Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南 |
 | [AlexAnys/awesome-openclaw-usecases-zh](https://github.com/AlexAnys/awesome-openclaw-usecases-zh) | 4,461 | - | 🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 新手友好  |
-| [muxuuu/serenity-skill](https://github.com/muxuuu/serenity-skill) | 4,218 | Python | Serenity-inspired Agent Skill for supply-chain bottleneck stock research |
-| [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) | 3,794 | Python | A personal knowledge base that builds and maintains itself. Drop in sources —... |
-| [NarratorAI-Studio/narrator-ai-cli-skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | 3,490 | - | AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用 |
+| [muxuuu/serenity-skill](https://github.com/muxuuu/serenity-skill) | 4,220 | Python | Serenity-inspired Agent Skill for supply-chain bottleneck stock research |
+| [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) | 3,795 | Python | A personal knowledge base that builds and maintains itself. Drop in sources —... |
+| [NarratorAI-Studio/narrator-ai-cli-skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) | 3,492 | - | AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用 |
 | [slowmist/openclaw-security-practice-guide](https://github.com/slowmist/openclaw-security-practice-guide) | 2,826 | Shell | This guide is designed for OpenClaw itself (Agent-facing), not as a tradition... |
-| [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | 2,342 | TypeScript | AI digital-human talking-head videos from one photo: Renoise MCP generation +... |
-| [dmoshehun-prog/learn-from-materials](https://github.com/dmoshehun-prog/learn-from-materials) | 1,640 | Python | Turn PDFs, books and papers into interactive learning webpages｜将复杂材料转化为可追溯、可测... |
-| [labarba/sciwrite](https://github.com/labarba/sciwrite) | 1,226 | Python | Agent Skill for AI-assisted manuscript writing review, based on Dr. Kristin S... |
+| [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | 2,346 | TypeScript | AI digital-human talking-head videos from one photo: Renoise MCP generation +... |
+| [dmoshehun-prog/learn-from-materials](https://github.com/dmoshehun-prog/learn-from-materials) | 1,644 | Python | Turn PDFs, books and papers into interactive learning webpages｜将复杂材料转化为可追溯、可测... |
+| [labarba/sciwrite](https://github.com/labarba/sciwrite) | 1,227 | Python | Agent Skill for AI-assisted manuscript writing review, based on Dr. Kristin S... |
 | [olelehmann1337/autoresearch-skill](https://github.com/olelehmann1337/autoresearch-skill) | 985 | - | - |
 | [nashsu/autocli-skill](https://github.com/nashsu/autocli-skill) | 940 | - | The perfect companion for ClaudeCode/OpenClaw/Agent, Give your AI Agent the a... |
 | [AlexAnys/opencrew](https://github.com/AlexAnys/opencrew) | 499 | Shell | Openclaw多智能体协同系统 | Multi-Agent OS for Decision Makers — 基于 OpenClaw (Clawbot)... |
@@ -102,16 +102,16 @@
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 201,295 | Python | Python tool for converting files and office documents to Markdown. |
-| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,333 | TypeScript | Virtual whiteboard for sketching hand-drawn like diagrams |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112,084 | TypeScript | The 1st Collaborative AI Design Agent Workspace. Local-first and open source.... |
-| [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 43,153 | Zig | Lightpanda: the headless browser designed for AI and automation |
-| [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 31,256 | HTML | AI-agent Skill for generating polished HTML slide decks: editorial magazine a... |
-| [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) | 13,531 | - | 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill |
-| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | 9,417 | HTML | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for b... |
-| [geekjourneyx/md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) | 3,845 | Go | 面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、... |
-| [imraywang/wewrite](https://github.com/imraywang/wewrite) | 3,830 | Python | 公众号内容全流程 Skill，从热点抓取到微信草稿箱，一句话跑完整条内容管道 |
-| [paywallpro/paywall-gallery](https://github.com/paywallpro/paywall-gallery) | 966 | - | Top iOS app subscription paywall and onboarding gallery with screenshots, vid... |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 201,640 | Python | Python tool for converting files and office documents to Markdown. |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,385 | TypeScript | Virtual whiteboard for sketching hand-drawn like diagrams |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112,165 | TypeScript | The 1st Collaborative AI Design Agent Workspace. Local-first and open source.... |
+| [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 43,178 | Zig | Lightpanda: the headless browser designed for AI and automation |
+| [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 31,292 | HTML | AI-agent Skill for generating polished HTML slide decks: editorial magazine a... |
+| [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) | 13,538 | - | 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill |
+| [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | 9,421 | HTML | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for b... |
+| [geekjourneyx/md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) | 3,846 | Go | 面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、... |
+| [imraywang/wewrite](https://github.com/imraywang/wewrite) | 3,834 | Python | 公众号内容全流程 Skill，从热点抓取到微信草稿箱，一句话跑完整条内容管道 |
+| [paywallpro/paywall-gallery](https://github.com/paywallpro/paywall-gallery) | 967 | - | Top iOS app subscription paywall and onboarding gallery with screenshots, vid... |
 | [hypooo/app-store-price](https://github.com/hypooo/app-store-price) | 833 | Java | App Store 价格查询 - 查询应用在不同地区的价格和内购信息 |
 | [zhaoolee/notes](https://github.com/zhaoolee/notes) | 358 | TypeScript | 开源版锤子便签，复刻锤科美学，一键Docker私有化部署，支持skill调用，支持dsh plugin，支持多租户，一键生成公众号格式，支持导出便签为图片 |
 | [joeseesun/Qiaomu-QuickPrompt](https://github.com/joeseesun/Qiaomu-QuickPrompt) | 66 | JavaScript | Chrome side-panel prompt manager with shortcut expansion and built-in Chinese... |
@@ -120,13 +120,13 @@
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 58,426 | Shell | Teach your agent to use Obsidian and open formats including Markdown, Bases, ... |
-| [axtonliu/axton-obsidian-visual-skills](https://github.com/axtonliu/axton-obsidian-visual-skills) | 3,700 | - | Visual Skills Pack for Obsidian: generate Canvas, Excalidraw, and Mermaid dia... |
-| [haierkeys/obsidian-fast-note-sync](https://github.com/haierkeys/obsidian-fast-note-sync) | 3,245 | JavaScript | Can be privately deployed, focusing on providing Obsidian users with a seamle... |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 58,667 | Shell | Teach your agent to use Obsidian and open formats including Markdown, Bases, ... |
+| [axtonliu/axton-obsidian-visual-skills](https://github.com/axtonliu/axton-obsidian-visual-skills) | 3,699 | - | Visual Skills Pack for Obsidian: generate Canvas, Excalidraw, and Mermaid dia... |
+| [haierkeys/obsidian-fast-note-sync](https://github.com/haierkeys/obsidian-fast-note-sync) | 3,249 | JavaScript | Can be privately deployed, focusing on providing Obsidian users with a seamle... |
 | [helloxz/onenav](https://github.com/helloxz/onenav) | 3,143 | JavaScript | 使用PHP + SQLite 3开发的书签管理系统，将浏览器书签集中式管理，做到一处部署，随处访问。 |
-| [haierkeys/fast-note-sync-service](https://github.com/haierkeys/fast-note-sync-service) | 2,656 | Go | High-performance, low-latency note synchronization, online management, and re... |
+| [haierkeys/fast-note-sync-service](https://github.com/haierkeys/fast-note-sync-service) | 2,657 | Go | High-performance, low-latency note synchronization, online management, and re... |
 | [heyitsnoah/claudesidian](https://github.com/heyitsnoah/claudesidian) | 2,620 | Python | - |
-| [fxyadela/write-then-publish](https://github.com/fxyadela/write-then-publish) | 658 | JavaScript | 本地优先的中文内容排版工具：把 Markdown 转成小红书图文卡片、公众号长文和可下载图片，并支持 Obsidian 工作流。 |
+| [fxyadela/write-then-publish](https://github.com/fxyadela/write-then-publish) | 660 | JavaScript | 本地优先的中文内容排版工具：把 Markdown 转成小红书图文卡片、公众号长文和可下载图片，并支持 Obsidian 工作流。 |
 | [joeseesun/qiaomu-book-reader-legacy](https://github.com/joeseesun/qiaomu-book-reader-legacy) | 241 | CSS | 在 Obsidian 中阅读 EPUB、FB2 与 PDF，划线批注、就地问 AI、笔记回到原文 | Read EPUB/FB2/PDF in Obsid... |
 | [mnaoumov/obsidian-custom-attachment-location](https://github.com/mnaoumov/obsidian-custom-attachment-location) | 174 | TypeScript | Choose where attachments go and how they are named, with patterns and tokens,... |
 | [Go1c/FastNodeSync-CLI](https://github.com/Go1c/FastNodeSync-CLI) | 38 | Python | CLI client for Fast Note Sync Service - sync Obsidian vaults from headless se... |
@@ -136,11 +136,11 @@
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126,204 | TypeScript | TradingAgents: Towards Agentic Finance Research |
-| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 76,313 | Python | Open Data Platform for analysts, quants and AI agents. |
-| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14,355 | Python | The most complete open-source, self-hosted Agentic Trading OS—AI research, Py... |
-| [TNT-Likely/BeeCount](https://github.com/TNT-Likely/BeeCount) | 3,050 | Dart | Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebD... |
-| [hananedupouy/LLMs-in-Finance](https://github.com/hananedupouy/LLMs-in-Finance) | 899 | Jupyter Notebook | LLMs in Finance - Generative AI - AI Agents  |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126,287 | TypeScript | TradingAgents: Towards Agentic Finance Research |
+| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 76,345 | Python | Open Data Platform for analysts, quants and AI agents. |
+| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14,371 | Python | The most complete open-source, self-hosted Agentic Trading OS—AI research, Py... |
+| [TNT-Likely/BeeCount](https://github.com/TNT-Likely/BeeCount) | 3,055 | Dart | Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebD... |
+| [hananedupouy/LLMs-in-Finance](https://github.com/hananedupouy/LLMs-in-Finance) | 900 | Jupyter Notebook | LLMs in Finance - Generative AI - AI Agents  |
 | [TNT-Likely/BeeCount-Cloud](https://github.com/TNT-Likely/BeeCount-Cloud) | 232 | Python | Self-hosted cloud for BeeCount — one Docker image runs the sync server + web ... |
 | [Robs87/family-cashflow-radar](https://github.com/Robs87/family-cashflow-radar) | 1 | Python | 家庭现金流雷达：BeeCount Cloud 流水记录层 + 本地家庭现金流分析和决策系统 |
 
@@ -148,11 +148,11 @@
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 219,838 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It con... |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 119,917 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Re... |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 220,136 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It con... |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 120,120 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Re... |
 | [RSSNext/Folo](https://github.com/RSSNext/Folo) | 39,489 | TypeScript | 🧡 Folo is the AI RSS Reader |
-| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,964 | Rust | Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to cle... |
-| [zarazhangrui/follow-builders](https://github.com/zarazhangrui/follow-builders) | 7,275 | JavaScript | AI builders digest — monitors top AI builders on X and YouTube podcasts, remi... |
+| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,969 | Rust | Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to cle... |
+| [zarazhangrui/follow-builders](https://github.com/zarazhangrui/follow-builders) | 7,279 | JavaScript | AI builders digest — monitors top AI builders on X and YouTube podcasts, remi... |
 | [kevinho/clawfeed](https://github.com/kevinho/clawfeed) | 2,438 | HTML | ClawFeed — AI-powered news digest with structured summaries from Twitter/RSS ... |
 | [Robs87/RSSAggregatorforWeb3](https://github.com/Robs87/RSSAggregatorforWeb3) | 1 | - | Bootstrapping your personal Web3 info hub from more than 500 RSS Feeds. |
 
@@ -161,7 +161,7 @@
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
 | [malinkang/weread2notion-pro](https://github.com/malinkang/weread2notion-pro) | 3,414 | Python | - |
-| [WANGXIN-567/weread-book-exporter](https://github.com/WANGXIN-567/weread-book-exporter) | 1,095 | Python | 📚 微信读书无损全书导出工具 — 一键导出双字体精排 PDF / EPUB / 纯 Markdown 笔记（适配 Obsidian & Notion），攻... |
+| [WANGXIN-567/weread-book-exporter](https://github.com/WANGXIN-567/weread-book-exporter) | 1,094 | Python | 📚 微信读书无损全书导出工具 — 一键导出双字体精排 PDF / EPUB / 纯 Markdown 笔记（适配 Obsidian & Notion），攻... |
 | [malinkang/douban2notion](https://github.com/malinkang/douban2notion) | 440 | Python | - |
 | [malinkang/Podcast2Notion](https://github.com/malinkang/Podcast2Notion) | 367 | Python | 预览效果 |
 | [malinkang/toggl2notion](https://github.com/malinkang/toggl2notion) | 85 | Python | - |
@@ -175,22 +175,22 @@
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 178,185 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Cod... |
-| [immich-app/immich](https://github.com/immich-app/immich) | 121,298 | TypeScript | High performance self-hosted photo and video management solution. |
-| [tw93/Mole](https://github.com/tw93/Mole) | 77,991 | Shell | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running... |
-| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever) | 32,877 | - | 提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。 |
-| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 27,741 | TypeScript | The easiest way to run WireGuard VPN + Web-based Admin UI. |
-| [fish2018/pansou](https://github.com/fish2018/pansou) | 15,573 | Go | PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型... |
-| [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) | 12,289 | Python | NAS媒体库自动化管理工具 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 180,646 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Cod... |
+| [immich-app/immich](https://github.com/immich-app/immich) | 121,377 | TypeScript | High performance self-hosted photo and video management solution. |
+| [tw93/Mole](https://github.com/tw93/Mole) | 78,080 | Shell | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running... |
+| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever) | 32,902 | - | 提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。 |
+| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 27,746 | TypeScript | The easiest way to run WireGuard VPN + Web-based Admin UI. |
+| [fish2018/pansou](https://github.com/fish2018/pansou) | 15,586 | Go | PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型... |
+| [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) | 12,293 | Python | NAS媒体库自动化管理工具 |
 | [cmliu/CF-Workers-docker.io](https://github.com/cmliu/CF-Workers-docker.io) | 9,153 | JavaScript | 这个项目是一个基于 Cloudflare Workers 的 Docker 镜像代理工具。它能够中转对 Docker 官方镜像仓库的请求，解决一些访问限制... |
-| [gdy666/lucky](https://github.com/gdy666/lucky) | 8,457 | Go | 软硬路由公网神器,ipv6/ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,rclone,ftp,webd... |
-| [deezertidal/shadowrocket-rules](https://github.com/deezertidal/shadowrocket-rules) | 6,868 | JavaScript | 小火箭 shadowrocket 配置文件 模块 脚本 module sgmodule 图文教程 规则 分流 破解 解锁 |
-| [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | 6,804 | Go | 🌚 🌍 🌝 GeoIP 增强版，自由定制多种格式 GeoIP 文件，包括但不限于 V2Ray dat 格式文件 geoip.dat、MaxMind mmd... |
-| [LOWERTOP/Shadowrocket-First](https://github.com/LOWERTOP/Shadowrocket-First) | 5,886 | - | 小火箭配色与配置 |
-| [heartleo/zlib](https://github.com/heartleo/zlib) | 5,760 | Go | A command-line tool for Z-Library. Search, download, send to Kindle and WeRea... |
+| [gdy666/lucky](https://github.com/gdy666/lucky) | 8,464 | Go | 软硬路由公网神器,ipv6/ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,rclone,ftp,webd... |
+| [deezertidal/shadowrocket-rules](https://github.com/deezertidal/shadowrocket-rules) | 6,870 | JavaScript | 小火箭 shadowrocket 配置文件 模块 脚本 module sgmodule 图文教程 规则 分流 破解 解锁 |
+| [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | 6,808 | Go | 🌚 🌍 🌝 GeoIP 增强版，自由定制多种格式 GeoIP 文件，包括但不限于 V2Ray dat 格式文件 geoip.dat、MaxMind mmd... |
+| [LOWERTOP/Shadowrocket-First](https://github.com/LOWERTOP/Shadowrocket-First) | 5,885 | - | 小火箭配色与配置 |
+| [heartleo/zlib](https://github.com/heartleo/zlib) | 5,861 | Go | A command-line tool for Z-Library. Search, download, send to Kindle and WeRea... |
 | [LOWERTOP/Shadowrocket](https://github.com/LOWERTOP/Shadowrocket) | 5,685 | HTML | Shadowrocket 使用手册 补完计划 |
-| [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API) | 3,673 | Rust | Local AI routing gateway with Agent client takeover — reuse existing client l... |
-| [Toperlock/sing-box-subscribe](https://github.com/Toperlock/sing-box-subscribe) | 2,611 | Python | - |
+| [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API) | 3,713 | Rust | Local AI routing gateway with Agent client takeover — reuse existing client l... |
+| [Toperlock/sing-box-subscribe](https://github.com/Toperlock/sing-box-subscribe) | 2,612 | Python | - |
 | [Cirn09/calibre-do-not-translate-my-path](https://github.com/Cirn09/calibre-do-not-translate-my-path) | 1,898 | Python | Switch my calibre library from ascii path to plain Unicode path. 将我的书库从拼音目录切换... |
 | [iab0x00/ProxyRules](https://github.com/iab0x00/ProxyRules) | 863 | - | - |
 | [BruceLanLan/ghostty-config](https://github.com/BruceLanLan/ghostty-config) | 482 | Makefile | 我的Ghostty终极配置 - Claude最佳伴侣（零报错版） |
@@ -200,12 +200,12 @@
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) | 85,777 | - | 所有小初高、大学PDF教材。 |
-| [byoungd/up](https://github.com/byoungd/up) | 71,421 | JavaScript | 人生指南 人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI |
-| [hehonghui/awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks) | 40,441 | CSS | 经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新 |
-| [ZuodaoTech/everyone-can-use-english](https://github.com/ZuodaoTech/everyone-can-use-english) | 40,050 | TypeScript | 人人都能用英语 |
-| [smartcontractkit/full-blockchain-solidity-course-js](https://github.com/smartcontractkit/full-blockchain-solidity-course-js) | 14,046 | - | Learn Blockchain, Solidity, and Full Stack Web3 Development with Javascript |
-| [iChochy/NCE](https://github.com/iChochy/NCE) | 4,687 | JavaScript | 《新概念英语》全四册在线课文朗读、单句点读、中英对照 |
+| [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) | 85,805 | - | 所有小初高、大学PDF教材。 |
+| [byoungd/up](https://github.com/byoungd/up) | 71,449 | JavaScript | 中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。 |
+| [hehonghui/awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks) | 40,469 | CSS | 经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新 |
+| [ZuodaoTech/everyone-can-use-english](https://github.com/ZuodaoTech/everyone-can-use-english) | 40,062 | TypeScript | 人人都能用英语 |
+| [smartcontractkit/full-blockchain-solidity-course-js](https://github.com/smartcontractkit/full-blockchain-solidity-course-js) | 14,047 | - | Learn Blockchain, Solidity, and Full Stack Web3 Development with Javascript |
+| [iChochy/NCE](https://github.com/iChochy/NCE) | 4,691 | JavaScript | 《新概念英语》全四册在线课文朗读、单句点读、中英对照 |
 | [andysingal/llm-course](https://github.com/andysingal/llm-course) | 894 | Jupyter Notebook | - |
 | [csfive/CS50x](https://github.com/csfive/CS50x) | 616 | C | 🦆 Harvard CS50x Solutions · 计算机科学导论 |
 | [andyhuo520/beanpod](https://github.com/andyhuo520/beanpod) | 115 | Swift | 豆仓 BeanPod：原生 macOS 录音豆管理 App — 本机转写、纪要待办、知识库问答、逐句回听与英语学习、MCP 接入 Claude / Codex |
@@ -214,53 +214,53 @@
 
 | Repo | ⭐ | 语言 | 说明 |
 |---|---|---|---|
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,715 | Python | :books: Freely available programming books |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 345,800 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
-| [2dust/v2rayN](https://github.com/2dust/v2rayN) | 122,682 | C# | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others |
-| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | 100,362 | TypeScript | The open-source CapCut alternative |
-| [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 59,000 | Kotlin | 翻墙-科学上网 |
-| [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | 37,333 | Swift | bluetooth mesh chat, IRC vibes |
-| [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | 34,539 | C++ | An MCP-based chatbot | 一个基于MCP的聊天机器人 |
-| [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 25,458 | Python | 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满... |
-| [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) | 24,461 | HTML | 1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-g... |
-| [liketrek/TREK](https://github.com/liketrek/TREK) | 16,280 | TypeScript | The most complete open-source travel planner: real-time collaboration, bookin... |
-| [peach-mitao/peach](https://github.com/peach-mitao/peach) | 15,970 | Python | Peach: Local-first video metadata scraper and media manager. |
-| [oblien/openship](https://github.com/oblien/openship) | 15,564 | TypeScript | Self-hosted deployment platform |
-| [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) | 13,747 | Shell | Run sing-box/mihomo as client in shell |
-| [tailscale/tailcat](https://github.com/tailscale/tailcat) | 12,457 | Go | like netcat, but over Tailscale's data plane, without Tailscale's control plane |
-| [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) | 10,904 | C# | A free, open-source Windows desktop organizer with native-feeling WinUI 3 wid... |
-| [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) | 10,431 | Swift | A native macOS launcher built for productivity. Fast, lightweight, and open s... |
-| [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) | 9,394 | Elixir | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] |
-| [zerobrewhq/zerobrew](https://github.com/zerobrewhq/zerobrew) | 8,289 | Rust | An up to 10x faster Homebrew client |
-| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 8,216 | Python | ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的... |
-| [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) | 7,813 | Python | 冰冷的钱就这样流进我温暖的口袋-游资（UZI）Skills — 让我们欢迎，股海贼王！66位投资大佬帮你看盘 · 22维数据 × 180条量化规则 × 1... |
-| [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | 5,846 | TypeScript | 词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio ... |
-| [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 5,013 | Python | Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything |
-| [SukkaW/Surge](https://github.com/SukkaW/Surge) | 4,799 | TypeScript | Rule Snippet & Rule Set for Surge / Mihomo (Clash.Meta) / Clash Premium (Drea... |
-| [wquguru/cicada](https://github.com/wquguru/cicada) | 4,541 | Swift | 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live sub... |
-| [flectar/mail](https://github.com/flectar/mail) | 4,194 | Rust | Built from the ground up for speed. Flectar Mail delivers native performance,... |
-| [n0de-sudo/Perfect-Rules](https://github.com/n0de-sudo/Perfect-Rules) | 3,870 | JavaScript | V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。 |
-| [alejandrobujan/tendedero](https://github.com/alejandrobujan/tendedero) | 3,581 | Swift | Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that han... |
-| [liandu2024/Open-Box](https://github.com/liandu2024/Open-Box) | 3,063 | Shell | Open-Box 一体化透明代理：OpenWrt / Debian / Ubuntu / Docker；自有程序闭源，第三方组件遵守原许可。 |
-| [YTwsy/OpenSurge-for-Mac](https://github.com/YTwsy/OpenSurge-for-Mac) | 3,058 | Go | Surge-style whole-home gateway and control plane for macOS with IPv4/IPv6 sup... |
-| [Jarvis322/macos-sysdata](https://github.com/Jarvis322/macos-sysdata) | 2,497 | Swift | See what is really inside macOS System Data and delete it item by item. A fre... |
-| [daimon3332/address](https://github.com/daimon3332/address) | 2,359 | JavaScript | A self-hosted address and synthetic test-profile generator for 27 countries a... |
-| [chadyi/StudyOnTV](https://github.com/chadyi/StudyOnTV) | 1,972 | Kotlin | StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where... |
-| [zephyr4123/snug](https://github.com/zephyr4123/snug) | 1,970 | Swift | 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版... |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,750 | Python | :books: Freely available programming books |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 346,553 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| [2dust/v2rayN](https://github.com/2dust/v2rayN) | 122,749 | C# | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others |
+| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | 100,414 | TypeScript | The open-source CapCut alternative |
+| [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 59,034 | Kotlin | 翻墙-科学上网 |
+| [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | 37,342 | Swift | bluetooth mesh chat, IRC vibes |
+| [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | 34,591 | C++ | An MCP-based chatbot | 一个基于MCP的聊天机器人 |
+| [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 25,509 | Python | 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满... |
+| [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) | 24,475 | HTML | 1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-g... |
+| [liketrek/TREK](https://github.com/liketrek/TREK) | 16,308 | TypeScript | The most complete open-source travel planner: real-time collaboration, bookin... |
+| [peach-mitao/peach](https://github.com/peach-mitao/peach) | 15,980 | Python | Peach: Local-first video metadata scraper and media manager. |
+| [oblien/openship](https://github.com/oblien/openship) | 15,570 | TypeScript | Self-hosted deployment platform |
+| [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) | 13,745 | Shell | Run sing-box/mihomo as client in shell |
+| [tailscale/tailcat](https://github.com/tailscale/tailcat) | 12,468 | Go | like netcat, but over Tailscale's data plane, without Tailscale's control plane |
+| [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) | 11,028 | C# | A free, open-source Windows desktop organizer with native-feeling WinUI 3 wid... |
+| [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) | 10,443 | Swift | A native macOS launcher built for productivity. Fast, lightweight, and open s... |
+| [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) | 9,399 | Elixir | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] |
+| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 8,308 | Python | ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的... |
+| [zerobrewhq/zerobrew](https://github.com/zerobrewhq/zerobrew) | 8,288 | Rust | An up to 10x faster Homebrew client |
+| [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) | 7,817 | Python | 冰冷的钱就这样流进我温暖的口袋-游资（UZI）Skills — 让我们欢迎，股海贼王！66位投资大佬帮你看盘 · 22维数据 × 180条量化规则 × 1... |
+| [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | 5,909 | TypeScript | 词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio ... |
+| [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 5,128 | Python | Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything |
+| [SukkaW/Surge](https://github.com/SukkaW/Surge) | 4,801 | TypeScript | Rule Snippet & Rule Set for Surge / Mihomo (Clash.Meta) / Clash Premium (Drea... |
+| [wquguru/cicada](https://github.com/wquguru/cicada) | 4,578 | Swift | 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live sub... |
+| [flectar/mail](https://github.com/flectar/mail) | 4,444 | Rust | Built from the ground up for speed. Flectar Mail delivers native performance,... |
+| [n0de-sudo/Perfect-Rules](https://github.com/n0de-sudo/Perfect-Rules) | 3,882 | JavaScript | V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。 |
+| [alejandrobujan/tendedero](https://github.com/alejandrobujan/tendedero) | 3,592 | Swift | Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that han... |
+| [liandu2024/Open-Box](https://github.com/liandu2024/Open-Box) | 3,073 | Shell | Open-Box 一体化透明代理：OpenWrt / Debian / Ubuntu / Docker；自有程序闭源，第三方组件遵守原许可。 |
+| [YTwsy/OpenSurge-for-Mac](https://github.com/YTwsy/OpenSurge-for-Mac) | 3,061 | Go | Surge-style whole-home gateway and control plane for macOS with IPv4/IPv6 sup... |
+| [Jarvis322/macos-sysdata](https://github.com/Jarvis322/macos-sysdata) | 2,502 | Swift | See what is really inside macOS System Data and delete it item by item. A fre... |
+| [daimon3332/address](https://github.com/daimon3332/address) | 2,362 | JavaScript | A self-hosted address and synthetic test-profile generator for 27 countries a... |
+| [zephyr4123/snug](https://github.com/zephyr4123/snug) | 1,983 | Swift | 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版... |
+| [chadyi/StudyOnTV](https://github.com/chadyi/StudyOnTV) | 1,979 | Kotlin | StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where... |
 | [alielsokary/CaskHub](https://github.com/alielsokary/CaskHub) | 1,537 | Swift | Native GUI for Homebrew Casks |
-| [zhihui-hu/one-ip](https://github.com/zhihui-hu/one-ip) | 1,317 | TypeScript | 瞬息洞察 IP 纯净底色与风险评级。仅需一键探寻，物理坐标、机房源流与代理轨迹尽收眼底。一站式 IP 与网络诊断工具箱：查询归属、ASN、信誉与风险，检测... |
+| [zhihui-hu/one-ip](https://github.com/zhihui-hu/one-ip) | 1,319 | TypeScript | 瞬息洞察 IP 纯净底色与风险评级。仅需一键探寻，物理坐标、机房源流与代理轨迹尽收眼底。一站式 IP 与网络诊断工具箱：查询归属、ASN、信誉与风险，检测... |
 | [yding-git/personal-edge-proxy](https://github.com/yding-git/personal-edge-proxy) | 1,277 | - | A practical multi-inbound, multi-outbound personal proxy setup with Xray, Hys... |
-| [0xkaka/homeport](https://github.com/0xkaka/homeport) | 981 | HTML | 把你的万人机场改造成住宅IP |
+| [0xkaka/homeport](https://github.com/0xkaka/homeport) | 995 | HTML | 把你的万人机场改造成住宅IP |
 | [wttwins/wrong-notebook](https://github.com/wttwins/wrong-notebook) | 903 | TypeScript | 一个基于AI的学生错题本 |
 | [jkudish/jev-mcp](https://github.com/jkudish/jev-mcp) | 602 | JavaScript | Fast, cheap, typed judgments from TypeSafe's Jev model, as MCP tools. |
-| [0xCoach/TaoSheng](https://github.com/0xCoach/TaoSheng) | 570 | Kotlin | 涛声 TaoSheng：24小时人生上下文记录，用一部手机全天收音 → 转写 → 认人 → AI 整理成待办与记忆，夜里的鼾声、梦话也记录。无需硬件、无需... |
-| [joeseesun/subcast](https://github.com/joeseesun/subcast) | 429 | TypeScript | 海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App | Bilingual subtitles, deep reads and AI ... |
+| [0xCoach/TaoSheng](https://github.com/0xCoach/TaoSheng) | 574 | Kotlin | 涛声 TaoSheng：24小时人生上下文记录，用一部手机全天收音 → 转写 → 认人 → AI 整理成待办与记忆，夜里的鼾声、梦话也记录。无需硬件、无需... |
+| [joeseesun/subcast](https://github.com/joeseesun/subcast) | 431 | TypeScript | 海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App | Bilingual subtitles, deep reads and AI ... |
 | [lineagett/cf-workers-nav](https://github.com/lineagett/cf-workers-nav) | 416 | JavaScript | ✨一个部署在Cloudflare上的的轻量化导航页面，可移动卡片式书签，方便管理 |
-| [tacshi/Soundcore](https://github.com/tacshi/Soundcore) | 372 | Dart | soundcore Work（安克 AI 录音豆 / D3200）本地管理 App：BLE 配对连接、录音管理、AI 实时转写、Wi-Fi SoftAP ... |
+| [tacshi/Soundcore](https://github.com/tacshi/Soundcore) | 373 | Dart | soundcore Work（安克 AI 录音豆 / D3200）本地管理 App：BLE 配对连接、录音管理、AI 实时转写、Wi-Fi SoftAP ... |
 | [666shen/tcp-dashboard](https://github.com/666shen/tcp-dashboard) | 297 | Shell | VPS的TCP深度调优面板 |
-| [dingxiaopi/clash-verge-static-ip](https://github.com/dingxiaopi/clash-verge-static-ip) | 154 | JavaScript | Clash Verge Rev 电脑版静态 IP 分流脚本，支持 X、AI 和 YouTube 分流及自动选线 |
+| [dingxiaopi/clash-verge-static-ip](https://github.com/dingxiaopi/clash-verge-static-ip) | 153 | JavaScript | Clash Verge Rev 电脑版静态 IP 分流脚本，支持 X、AI 和 YouTube 分流及自动选线 |
 | [joeseesun/qiaomu-bento-ppt](https://github.com/joeseesun/qiaomu-bento-ppt) | 126 | HTML | Use the standalone qiaomu-bento-ppt skill to create or edit qiaomu-style bent... |
-| [imraywang/openbean](https://github.com/imraywang/openbean) | 86 | Swift | Open-source local driver for the soundcore Work (D3200) recorder: BLE/Wi-Fi, ... |
+| [imraywang/openbean](https://github.com/imraywang/openbean) | 87 | Swift | Open-source local driver for the soundcore Work (D3200) recorder: BLE/Wi-Fi, ... |
 | [Bern3rsH/FenyiDic](https://github.com/Bern3rsH/FenyiDic) | 53 | TypeScript | Sense-level dictionary desktop app |
 | [Shawn-TKD/plaud-direct-pc-research](https://github.com/Shawn-TKD/plaud-direct-pc-research) | 22 | Kotlin | Owner-controlled PLAUD Note Pro and NotePin S direct-PC BLE interoperability ... |
 | [YanXudd/kids-tasks](https://github.com/YanXudd/kids-tasks) | 5 | HTML | Children task check-in and points reward system. Flask + Alpine.js + Docker |
